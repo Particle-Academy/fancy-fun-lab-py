@@ -16,6 +16,7 @@ promising otherwise until 1.0.
   The lab's first signing key is retired: certificates it already issued still
   verify, and nothing new it signs ever can. Consumers do nothing.
 - CI: re-pin org third-party allowlist to 2614224
+- Conformance fixtures 0.62.0: the `fun-lab/*` rows are now pinned at fancy-conformance 0.62.0 (was 0.50.0), in the CI checkout ref and `PINNED_SUITE_VERSION`. Test-only; no runtime change, nothing to do.
 
 ## [0.1.1] - 2026-11-17
 

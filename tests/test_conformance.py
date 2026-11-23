@@ -26,7 +26,7 @@ from .scenario_runner import run_scenario
 
 #: Moved deliberately, never automatically. A pin that follows whatever is on
 #: disk asserts nothing. CI checks out `ref: v<this>`; move the two together.
-PINNED_SUITE_VERSION = "0.50.0"
+PINNED_SUITE_VERSION = "0.62.0"
 
 #: Rows per suite at the pinned version: the vacuity guard.
 SUITES = {
